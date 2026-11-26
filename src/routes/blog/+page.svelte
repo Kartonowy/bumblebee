@@ -14,7 +14,7 @@
             <a href={resolve(`/blog/${post.rowid}`, {})}><h3>{post.title}</h3></a>
             <span>—  {new Date(post.publishedAt!).toLocaleDateString("pl-PL")}</span>
         </span>
-        <p>{post.content.split(" ").slice(0, 37).join(" ")}...</p>
+        <p>{@html post.content.split(" ").slice(0, 37).join(" ")}...</p>
         <span>
             lang: <span class="language">{post.language}</span>
             tags: {#each post.tags as tag (tag)} <span class="tag">{tag}</span> {/each}
