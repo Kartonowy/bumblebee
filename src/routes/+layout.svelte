@@ -24,6 +24,7 @@
 	<a href={resolve("/tierlist", {})} data-sveltekit-preload-data>Tierlist</a>
 	<a href={resolve("/tracker", {})} data-sveltekit-preload-data>Tracker</a>
 	<a href={resolve("/blog", {})} data-sveltekit-preload-data>Blog</a>
+	<a href={resolve("/dailies", {})} data-sveltekit-preload-data>Dailies</a>
 	<a href={resolve("/dashboard", {})}>Dashboard</a>
 	{#if data.logged}
     	<a href={resolve("/dashboard/edit/tierlist", {})}>Edit tierlist</a>
